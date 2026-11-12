@@ -117,7 +117,7 @@ h2 { font-size: 2.1rem; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 1
 .note { background: var(--tint); border-radius: 14px; padding: 16px 18px; color: var(--text-secondary); font-size: 0.95rem; margin-top: 24px; }
 
 .contact-btn { display: inline-block; margin-top: 8px; background: var(--navy); color: #fff; padding: 12px 24px; border-radius: 12px; text-decoration: none; font-weight: 600; }
-footer.foot { background: var(--navy-deep); color: #C6D0EA; text-align: center; padding: 34px 24px; font-size: 0.9rem; }
+footer.foot { background: var(--navy-deep); color: #C6D0EA; text-align: center; padding: 28px 24px; font-size: 0.75rem; }
 footer.foot a { color: #fff; }
 
 /* Content pages (doctors, privacy) */
